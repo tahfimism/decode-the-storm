@@ -3,3 +3,15 @@
 viewer/replay.json
 .DS_Store
 Thumbs.db
+
+# Team workspace artifacts
+runs/*.json
+runs/*.csv
+dist/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [ "${ALLOW_MAIN_PUSH:-0}" != "1" ]; then
+  while read -r local_ref local_sha remote_ref remote_sha; do
+    if [ "$remote_ref" = "refs/heads/main" ]; then
+      echo "[pre-push] Direct push to 'main' is blocked. Use a slice branch (feat/m?-*) or ALLOW_MAIN_PUSH=1."
+      exit 1
+    fi
+  done
+fi
+
+echo "[pre-push] Checking .agents/skills <-> .claude/skills parity..."
+python3 scripts/sync_skills.py --check
+
+if [ -f "run.py" ] && [ -f "submissions/team_bot.py" ]; then
+  echo "[pre-push] Running official AST + determinism + timing check..."
+  python3 run.py --bot submissions/team_bot.py --check --all >/dev/null
+fi
+
+echo "[pre-push] Checks passed."

@@ -1,0 +1,4783 @@
+{
+  "bot": "bot.py",
+  "sha256": "6449cb6ccfba4baf2a1d229ec15d00da1dc31168e1f53176b42a0e824bf91a91",
+  "summary": {
+    "final_score": 68.45,
+    "avg_score": 91.95,
+    "min_score": 13.63,
+    "count": 30,
+    "worst": "unseen_620019_mountain_frontier",
+    "worst_seed": 620019,
+    "errors": 0,
+    "spikes": 0,
+    "handoffs": 0,
+    "crashes": 192,
+    "nfz": 183,
+    "invalid": 0,
+    "pad_ticks": 103,
+    "outage_ticks": 1678,
+    "standby_ticks": 0,
+    "blocked_at_end": 0,
+    "recon": 20,
+    "zones": 30,
+    "init_cpu_ms": 0.0,
+    "cpu_ms": 31.25,
+    "peak_cpu_ms": 31.25,
+    "max_wall_ms": 3.481,
+    "pad_max": 9,
+    "outage_max": 62,
+    "standby_max": 0,
+    "blocked_max": 70
+  },
+  "worst_map_ablations": [
+    {
+      "removed": [
+        "no_fly_zones"
+      ],
+      "score": 49.02,
+      "delivered": 8,
+      "crashes": 6,
+      "nfz": 0,
+      "invalid": 0,
+      "error": ""
+    },
+    {
+      "removed": [
+        "hub_blackouts"
+      ],
+      "score": 20.8,
+      "delivered": 3,
+      "crashes": 8,
+      "nfz": 26,
+      "invalid": 0,
+      "error": ""
+    },
+    {
+      "removed": [
+        "storms"
+      ],
+      "score": 67.09,
+      "delivered": 11,
+      "crashes": 8,
+      "nfz": 38,
+      "invalid": 0,
+      "error": ""
+    },
+    {
+      "removed": [
+        "no_fly_zones",
+        "hub_blackouts",
+        "storms"
+      ],
+      "score": 80.45,
+      "delivered": 11,
+      "crashes": 8,
+      "nfz": 0,
+      "invalid": 0,
+      "error": ""
+    }
+  ],
+  "prefixes": {
+    "15": {
+      "final_score": 81.81,
+      "avg_score": 100.74,
+      "min_score": 37.62,
+      "count": 15,
+      "worst": "unseen_620013_mountain_frontier",
+      "worst_seed": 620013,
+      "errors": 0,
+      "spikes": 0,
+      "handoffs": 0,
+      "crashes": 100,
+      "nfz": 109,
+      "invalid": 0,
+      "pad_ticks": 43,
+      "outage_ticks": 1048,
+      "standby_ticks": 0,
+      "blocked_at_end": 0,
+      "recon": 12,
+      "zones": 16,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 31.25,
+      "peak_cpu_ms": 31.25,
+      "max_wall_ms": 3.481,
+      "pad_max": 4,
+      "outage_max": 62,
+      "standby_max": 0,
+      "blocked_max": 62
+    },
+    "25": {
+      "final_score": 69.75,
+      "avg_score": 93.81,
+      "min_score": 13.63,
+      "count": 25,
+      "worst": "unseen_620019_mountain_frontier",
+      "worst_seed": 620019,
+      "errors": 0,
+      "spikes": 0,
+      "handoffs": 0,
+      "crashes": 161,
+      "nfz": 152,
+      "invalid": 0,
+      "pad_ticks": 90,
+      "outage_ticks": 1513,
+      "standby_ticks": 0,
+      "blocked_at_end": 0,
+      "recon": 17,
+      "zones": 25,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 31.25,
+      "peak_cpu_ms": 31.25,
+      "max_wall_ms": 3.481,
+      "pad_max": 9,
+      "outage_max": 62,
+      "standby_max": 0,
+      "blocked_max": 70
+    }
+  },
+  "results": [
+    {
+      "seed": 620000,
+      "scenario": "unseen_620000_urban_night",
+      "budget": 889,
+      "score": 151.83,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 33,
+      "orders": 197,
+      "crashes": 8,
+      "nfz": 6,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 31.25,
+      "max_wall_ms": 0.918,
+      "peak_cpu_ms": 31.25,
+      "peak_tick": 234,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D01_R",
+          "hub": "A70",
+          "status": "NO_POWER",
+          "start": 40,
+          "battery_pct": 17.7,
+          "end": 82,
+          "ticks": 43
+        },
+        {
+          "drone": "D07_R",
+          "hub": "A70",
+          "status": "NO_POWER",
+          "start": 43,
+          "battery_pct": 13.9,
+          "end": 82,
+          "ticks": 40
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A70",
+          "status": "NO_POWER",
+          "start": 45,
+          "battery_pct": 23.9,
+          "end": 82,
+          "ticks": 38
+        },
+        {
+          "drone": "D01_R",
+          "hub": "A70",
+          "status": "WAITING_PAD",
+          "start": 83,
+          "battery_pct": 17.7,
+          "end": 83,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A70",
+          "status": "WAITING_PAD",
+          "start": 83,
+          "battery_pct": 23.9,
+          "end": 85,
+          "ticks": 3
+        },
+        {
+          "drone": "D07_R",
+          "hub": "A70",
+          "status": "WAITING_PAD",
+          "start": 84,
+          "battery_pct": 21.7,
+          "end": 84,
+          "ticks": 1
+        },
+        {
+          "drone": "D01_R",
+          "hub": "A70",
+          "status": "WAITING_PAD",
+          "start": 85,
+          "battery_pct": 25.6,
+          "end": 86,
+          "ticks": 2
+        },
+        {
+          "drone": "D07_R",
+          "hub": "A70",
+          "status": "WAITING_PAD",
+          "start": 86,
+          "battery_pct": 29.6,
+          "end": 87,
+          "ticks": 2
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A70",
+          "status": "WAITING_PAD",
+          "start": 87,
+          "battery_pct": 34.5,
+          "end": 89,
+          "ticks": 3
+        },
+        {
+          "drone": "D01_R",
+          "hub": "A70",
+          "status": "WAITING_PAD",
+          "start": 88,
+          "battery_pct": 33.4,
+          "end": 88,
+          "ticks": 1
+        }
+      ],
+      "blocked_max": 44,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 522.8,
+          "y": 399.0
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 518.3,
+          "y": 380.3
+        },
+        {
+          "tick": 42,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 514.1,
+          "y": 361.5
+        },
+        {
+          "tick": 43,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 510.2,
+          "y": 342.8
+        },
+        {
+          "tick": 44,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 506.6,
+          "y": 324.0
+        },
+        {
+          "tick": 45,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 503.5,
+          "y": 305.3
+        },
+        {
+          "tick": 45,
+          "type": "CRASH",
+          "drone_id": "D08_S",
+          "x": 503.5,
+          "y": 305.3
+        },
+        {
+          "tick": 53,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 364.3,
+          "y": 802.3
+        },
+        {
+          "tick": 69,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 687.2,
+          "y": 523.7
+        },
+        {
+          "tick": 84,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 780.2,
+          "y": 621.0
+        },
+        {
+          "tick": 106,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 550.2,
+          "y": 582.4
+        },
+        {
+          "tick": 109,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 480.1,
+          "y": 600.3
+        },
+        {
+          "tick": 168,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 758.8,
+          "y": 594.2
+        },
+        {
+          "tick": 231,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 360.2,
+          "y": 103.4
+        }
+      ],
+      "pad_ticks": 13,
+      "pad_max": 3,
+      "outage_ticks": 121,
+      "outage_max": 43,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620001,
+      "scenario": "unseen_620001_mountain_frontier",
+      "budget": 866,
+      "score": 50.17,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 9,
+      "orders": 180,
+      "crashes": 7,
+      "nfz": 5,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.913,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 227,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D03_H",
+          "hub": "J",
+          "status": "NO_POWER",
+          "start": 45,
+          "battery_pct": 19.0,
+          "end": 79,
+          "ticks": 35
+        }
+      ],
+      "blocked_max": 35,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 28,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 664.8,
+          "y": 715.6
+        },
+        {
+          "tick": 34,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 596.8,
+          "y": 426.4
+        },
+        {
+          "tick": 43,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 599.0,
+          "y": 339.4
+        },
+        {
+          "tick": 44,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 582.9,
+          "y": 351.0
+        },
+        {
+          "tick": 45,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 566.8,
+          "y": 362.6
+        },
+        {
+          "tick": 46,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 550.8,
+          "y": 374.2
+        },
+        {
+          "tick": 47,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 534.9,
+          "y": 385.9
+        },
+        {
+          "tick": 47,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 534.9,
+          "y": 385.9
+        },
+        {
+          "tick": 48,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 521.0,
+          "y": 423.5
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 606.2,
+          "y": 598.7
+        },
+        {
+          "tick": 70,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 376.9,
+          "y": 444.1
+        },
+        {
+          "tick": 155,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 534.5,
+          "y": 490.7
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 35,
+      "outage_max": 35,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620002,
+      "scenario": "unseen_620002_archipelago",
+      "budget": 719,
+      "score": 111.52,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 2,
+      "delivered": 19,
+      "orders": 182,
+      "crashes": 6,
+      "nfz": 0,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.714,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D02_S",
+          "hub": "A15",
+          "status": "NO_POWER",
+          "start": 32,
+          "battery_pct": 30.6,
+          "end": 71,
+          "ticks": 40
+        },
+        {
+          "drone": "D01_R",
+          "hub": "A15",
+          "status": "NO_POWER",
+          "start": 36,
+          "battery_pct": 26.9,
+          "end": 71,
+          "ticks": 36
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A15",
+          "status": "WAITING_PAD",
+          "start": 72,
+          "battery_pct": 30.6,
+          "end": 72,
+          "ticks": 1
+        },
+        {
+          "drone": "D01_R",
+          "hub": "A15",
+          "status": "WAITING_PAD",
+          "start": 73,
+          "battery_pct": 34.7,
+          "end": 73,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A15",
+          "status": "WAITING_PAD",
+          "start": 74,
+          "battery_pct": 41.2,
+          "end": 74,
+          "ticks": 1
+        },
+        {
+          "drone": "D01_R",
+          "hub": "A15",
+          "status": "WAITING_PAD",
+          "start": 115,
+          "battery_pct": 26.4,
+          "end": 115,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A15",
+          "status": "WAITING_PAD",
+          "start": 116,
+          "battery_pct": 36.6,
+          "end": 117,
+          "ticks": 2
+        }
+      ],
+      "blocked_max": 41,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 32,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 658.8,
+          "y": 668.4
+        },
+        {
+          "tick": 45,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 625.5,
+          "y": 610.9
+        },
+        {
+          "tick": 88,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 279.8,
+          "y": 778.7
+        },
+        {
+          "tick": 90,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 475.9,
+          "y": 377.9
+        },
+        {
+          "tick": 136,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 807.5,
+          "y": 340.1
+        },
+        {
+          "tick": 161,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 807.5,
+          "y": 340.1
+        }
+      ],
+      "pad_ticks": 6,
+      "pad_max": 2,
+      "outage_ticks": 76,
+      "outage_max": 40,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620003,
+      "scenario": "unseen_620003_urban_night",
+      "budget": 722,
+      "score": 42.04,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 6,
+      "orders": 147,
+      "crashes": 6,
+      "nfz": 2,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.083,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D02_S",
+          "hub": "A66",
+          "status": "NO_POWER",
+          "start": 43,
+          "battery_pct": 40.5,
+          "end": 100,
+          "ticks": 58
+        },
+        {
+          "drone": "D05_S",
+          "hub": "A66",
+          "status": "NO_POWER",
+          "start": 52,
+          "battery_pct": 38.2,
+          "end": 100,
+          "ticks": 49
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A66",
+          "status": "WAITING_PAD",
+          "start": 101,
+          "battery_pct": 40.5,
+          "end": 101,
+          "ticks": 1
+        }
+      ],
+      "blocked_max": 59,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 44,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 691.5,
+          "y": 515.8
+        },
+        {
+          "tick": 54,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 509.6,
+          "y": 598.1
+        },
+        {
+          "tick": 55,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 583.3,
+          "y": 774.0
+        },
+        {
+          "tick": 55,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 583.3,
+          "y": 774.0
+        },
+        {
+          "tick": 64,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 623.6,
+          "y": 203.6
+        },
+        {
+          "tick": 112,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-2",
+          "x": 490.8,
+          "y": 545.5
+        },
+        {
+          "tick": 112,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 490.8,
+          "y": 545.5
+        },
+        {
+          "tick": 114,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 827.1,
+          "y": 580.6
+        }
+      ],
+      "pad_ticks": 1,
+      "pad_max": 1,
+      "outage_ticks": 107,
+      "outage_max": 58,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620004,
+      "scenario": "unseen_620004_valley",
+      "budget": 739,
+      "score": 166.92,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 0,
+      "delivered": 23,
+      "orders": 169,
+      "crashes": 6,
+      "nfz": 13,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.758,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 26,
+      "spikes": [],
+      "waits": [],
+      "blocked_max": 0,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 509.7,
+          "y": 523.6
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 487.4,
+          "y": 514.2
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 465.1,
+          "y": 504.7
+        },
+        {
+          "tick": 42,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 442.9,
+          "y": 495.1
+        },
+        {
+          "tick": 42,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 442.9,
+          "y": 495.1
+        },
+        {
+          "tick": 45,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 546.9,
+          "y": 411.3
+        },
+        {
+          "tick": 46,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 541.0,
+          "y": 433.4
+        },
+        {
+          "tick": 47,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "x": 541.0,
+          "y": 433.4
+        },
+        {
+          "tick": 48,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 544.0,
+          "y": 414.7
+        },
+        {
+          "tick": 49,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 547.3,
+          "y": 396.1
+        },
+        {
+          "tick": 50,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 550.9,
+          "y": 377.7
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 562.8,
+          "y": 340.0
+        },
+        {
+          "tick": 56,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 414.7,
+          "y": 392.5
+        },
+        {
+          "tick": 85,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 461.0,
+          "y": 443.1
+        },
+        {
+          "tick": 86,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 479.7,
+          "y": 450.8
+        },
+        {
+          "tick": 87,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 498.2,
+          "y": 458.7
+        },
+        {
+          "tick": 87,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 498.2,
+          "y": 458.7
+        },
+        {
+          "tick": 91,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 254.2,
+          "y": 361.3
+        },
+        {
+          "tick": 202,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 708.4,
+          "y": 502.9
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620005,
+      "scenario": "unseen_620005_coastal_gale",
+      "budget": 828,
+      "score": 118.3,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 1,
+      "delivered": 19,
+      "orders": 189,
+      "crashes": 6,
+      "nfz": 3,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.344,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D07_R",
+          "hub": "A75",
+          "status": "NO_POWER",
+          "start": 56,
+          "battery_pct": 1.0,
+          "end": 90,
+          "ticks": 35
+        }
+      ],
+      "blocked_max": 35,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 41,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 685.9,
+          "y": 673.3
+        },
+        {
+          "tick": 42,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 803.2,
+          "y": 661.4
+        },
+        {
+          "tick": 44,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 540.4,
+          "y": 675.2
+        },
+        {
+          "tick": 46,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 709.5,
+          "y": 797.3
+        },
+        {
+          "tick": 56,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 455.6,
+          "y": 408.4
+        },
+        {
+          "tick": 57,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 471.6,
+          "y": 385.9
+        },
+        {
+          "tick": 58,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 487.1,
+          "y": 363.1
+        },
+        {
+          "tick": 58,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 487.1,
+          "y": 363.1
+        },
+        {
+          "tick": 112,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 442.8,
+          "y": 539.3
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 35,
+      "outage_max": 35,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620006,
+      "scenario": "unseen_620006_urban_night",
+      "budget": 725,
+      "score": 79.72,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 15,
+      "orders": 166,
+      "crashes": 6,
+      "nfz": 7,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.073,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 92,
+      "spikes": [],
+      "waits": [],
+      "blocked_max": 0,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 42,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 469.4,
+          "y": 392.9
+        },
+        {
+          "tick": 43,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 407.0,
+          "y": 398.0
+        },
+        {
+          "tick": 43,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 487.1,
+          "y": 397.1
+        },
+        {
+          "tick": 44,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 424.1,
+          "y": 403.4
+        },
+        {
+          "tick": 45,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 441.1,
+          "y": 409.0
+        },
+        {
+          "tick": 45,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 543.6,
+          "y": 414.6
+        },
+        {
+          "tick": 46,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 458.0,
+          "y": 414.8
+        },
+        {
+          "tick": 47,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 474.9,
+          "y": 420.7
+        },
+        {
+          "tick": 47,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 474.9,
+          "y": 420.7
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 826.2,
+          "y": 427.1
+        },
+        {
+          "tick": 70,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 798.9,
+          "y": 502.0
+        },
+        {
+          "tick": 73,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 324.5,
+          "y": 211.2
+        },
+        {
+          "tick": 124,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 806.9,
+          "y": 181.3
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620007,
+      "scenario": "unseen_620007_mountain_frontier",
+      "budget": 887,
+      "score": 84.62,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 13,
+      "orders": 145,
+      "crashes": 7,
+      "nfz": 8,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.154,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D01_R",
+          "hub": "J",
+          "status": "NO_POWER",
+          "start": 26,
+          "battery_pct": 31.6,
+          "end": 76,
+          "ticks": 51
+        },
+        {
+          "drone": "D05_S",
+          "hub": "A49",
+          "status": "WAITING_PAD",
+          "start": 35,
+          "battery_pct": 44.5,
+          "end": 35,
+          "ticks": 1
+        },
+        {
+          "drone": "D08_S",
+          "hub": "A49",
+          "status": "WAITING_PAD",
+          "start": 36,
+          "battery_pct": 45.6,
+          "end": 36,
+          "ticks": 1
+        },
+        {
+          "drone": "D04_R",
+          "hub": "J",
+          "status": "NO_POWER",
+          "start": 50,
+          "battery_pct": 18.2,
+          "end": 76,
+          "ticks": 27
+        },
+        {
+          "drone": "D01_R",
+          "hub": "J",
+          "status": "WAITING_PAD",
+          "start": 77,
+          "battery_pct": 31.6,
+          "end": 78,
+          "ticks": 2
+        },
+        {
+          "drone": "D04_R",
+          "hub": "J",
+          "status": "WAITING_PAD",
+          "start": 79,
+          "battery_pct": 33.8,
+          "end": 79,
+          "ticks": 1
+        }
+      ],
+      "blocked_max": 53,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 41,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 235.9,
+          "y": 744.2
+        },
+        {
+          "tick": 54,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 819.7,
+          "y": 593.3
+        },
+        {
+          "tick": 59,
+          "type": "CRASH",
+          "drone_id": "D08_S",
+          "x": 597.1,
+          "y": 207.9
+        },
+        {
+          "tick": 65,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 651.7,
+          "y": 734.8
+        },
+        {
+          "tick": 66,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "x": 651.7,
+          "y": 734.8
+        },
+        {
+          "tick": 67,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 643.9,
+          "y": 736.6
+        },
+        {
+          "tick": 68,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 636.1,
+          "y": 738.6
+        },
+        {
+          "tick": 69,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 628.5,
+          "y": 740.8
+        },
+        {
+          "tick": 69,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 628.5,
+          "y": 740.8
+        },
+        {
+          "tick": 75,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 321.6,
+          "y": 413.2
+        },
+        {
+          "tick": 86,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 493.2,
+          "y": 269.1
+        },
+        {
+          "tick": 87,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 670.0,
+          "y": 634.8
+        },
+        {
+          "tick": 88,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 681.7,
+          "y": 643.4
+        },
+        {
+          "tick": 89,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 688.3,
+          "y": 646.7
+        },
+        {
+          "tick": 89,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 688.3,
+          "y": 646.7
+        }
+      ],
+      "pad_ticks": 5,
+      "pad_max": 2,
+      "outage_ticks": 78,
+      "outage_max": 51,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620008,
+      "scenario": "unseen_620008_archipelago",
+      "budget": 957,
+      "score": 157.6,
+      "error": "",
+      "handoffs": [],
+      "recon": 2,
+      "zones": 2,
+      "delivered": 32,
+      "orders": 199,
+      "crashes": 6,
+      "nfz": 6,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 1.616,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 14,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D02_S",
+          "hub": "A25",
+          "status": "NO_POWER",
+          "start": 34,
+          "battery_pct": 38.0,
+          "end": 79,
+          "ticks": 46
+        },
+        {
+          "drone": "D05_S",
+          "hub": "A25",
+          "status": "NO_POWER",
+          "start": 37,
+          "battery_pct": 33.2,
+          "end": 79,
+          "ticks": 43
+        },
+        {
+          "drone": "D04_R",
+          "hub": "A25",
+          "status": "NO_POWER",
+          "start": 44,
+          "battery_pct": 34.3,
+          "end": 79,
+          "ticks": 36
+        },
+        {
+          "drone": "D07_R",
+          "hub": "A25",
+          "status": "NO_POWER",
+          "start": 47,
+          "battery_pct": 21.7,
+          "end": 79,
+          "ticks": 33
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A25",
+          "status": "WAITING_PAD",
+          "start": 80,
+          "battery_pct": 38.0,
+          "end": 83,
+          "ticks": 4
+        },
+        {
+          "drone": "D04_R",
+          "hub": "A25",
+          "status": "WAITING_PAD",
+          "start": 80,
+          "battery_pct": 34.3,
+          "end": 82,
+          "ticks": 3
+        },
+        {
+          "drone": "D05_S",
+          "hub": "A25",
+          "status": "WAITING_PAD",
+          "start": 80,
+          "battery_pct": 33.2,
+          "end": 81,
+          "ticks": 2
+        },
+        {
+          "drone": "D05_S",
+          "hub": "A25",
+          "status": "WAITING_PAD",
+          "start": 83,
+          "battery_pct": 43.8,
+          "end": 84,
+          "ticks": 2
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A25",
+          "status": "WAITING_PAD",
+          "start": 90,
+          "battery_pct": 40.5,
+          "end": 90,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A25",
+          "status": "WAITING_PAD",
+          "start": 113,
+          "battery_pct": 41.1,
+          "end": 114,
+          "ticks": 2
+        },
+        {
+          "drone": "D05_S",
+          "hub": "C84",
+          "status": "NO_POWER",
+          "start": 113,
+          "battery_pct": 22.4,
+          "end": 174,
+          "ticks": 62
+        },
+        {
+          "drone": "D09_S",
+          "hub": "C84",
+          "status": "NO_POWER",
+          "start": 116,
+          "battery_pct": 30.6,
+          "end": 174,
+          "ticks": 59
+        }
+      ],
+      "blocked_max": 62,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 35,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 317.8,
+          "y": 648.1
+        },
+        {
+          "tick": 54,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 364.4,
+          "y": 712.0
+        },
+        {
+          "tick": 54,
+          "type": "CRASH",
+          "drone_id": "D08_S",
+          "x": 357.3,
+          "y": 795.7
+        },
+        {
+          "tick": 55,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 769.8,
+          "y": 621.8
+        },
+        {
+          "tick": 90,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 748.7,
+          "y": 528.2
+        },
+        {
+          "tick": 91,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 749.4,
+          "y": 541.6
+        },
+        {
+          "tick": 94,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 680.0,
+          "y": 576.3
+        },
+        {
+          "tick": 95,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 659.8,
+          "y": 558.8
+        },
+        {
+          "tick": 96,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 638.0,
+          "y": 545.2
+        },
+        {
+          "tick": 97,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "x": 638.0,
+          "y": 545.2
+        },
+        {
+          "tick": 108,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 774.4,
+          "y": 644.2
+        },
+        {
+          "tick": 143,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 397.2,
+          "y": 426.5
+        }
+      ],
+      "pad_ticks": 14,
+      "pad_max": 4,
+      "outage_ticks": 279,
+      "outage_max": 62,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620009,
+      "scenario": "unseen_620009_urban_night",
+      "budget": 735,
+      "score": 83.63,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 11,
+      "orders": 146,
+      "crashes": 6,
+      "nfz": 0,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.808,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D01_R",
+          "hub": "A39",
+          "status": "NO_POWER",
+          "start": 40,
+          "battery_pct": 24.3,
+          "end": 97,
+          "ticks": 58
+        },
+        {
+          "drone": "D04_R",
+          "hub": "B47",
+          "status": "NO_POWER",
+          "start": 84,
+          "battery_pct": 25.8,
+          "end": 136,
+          "ticks": 53
+        }
+      ],
+      "blocked_max": 58,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 38,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 481.0,
+          "y": 683.9
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 691.6,
+          "y": 161.4
+        },
+        {
+          "tick": 61,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 561.7,
+          "y": 493.7
+        },
+        {
+          "tick": 67,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 569.8,
+          "y": 700.4
+        },
+        {
+          "tick": 140,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 766.2,
+          "y": 398.1
+        },
+        {
+          "tick": 159,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 751.7,
+          "y": 293.5
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 111,
+      "outage_max": 58,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620010,
+      "scenario": "unseen_620010_valley",
+      "budget": 713,
+      "score": 64.57,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 0,
+      "delivered": 13,
+      "orders": 193,
+      "crashes": 6,
+      "nfz": 6,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.186,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [],
+      "blocked_max": 0,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 37,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 481.7,
+          "y": 462.3
+        },
+        {
+          "tick": 46,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 564.5,
+          "y": 634.1
+        },
+        {
+          "tick": 47,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 553.0,
+          "y": 625.8
+        },
+        {
+          "tick": 47,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 442.3,
+          "y": 562.3
+        },
+        {
+          "tick": 47,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 442.3,
+          "y": 562.3
+        },
+        {
+          "tick": 48,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 541.8,
+          "y": 617.2
+        },
+        {
+          "tick": 49,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 531.1,
+          "y": 608.3
+        },
+        {
+          "tick": 50,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 520.9,
+          "y": 599.2
+        },
+        {
+          "tick": 50,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 520.9,
+          "y": 599.2
+        },
+        {
+          "tick": 78,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 458.0,
+          "y": 479.1
+        },
+        {
+          "tick": 114,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 637.8,
+          "y": 549.1
+        },
+        {
+          "tick": 121,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 578.3,
+          "y": 516.0
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620011,
+      "scenario": "unseen_620011_coastal_gale",
+      "budget": 828,
+      "score": 132.41,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 29,
+      "orders": 199,
+      "crashes": 6,
+      "nfz": 0,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 3.481,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 15,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D05_S",
+          "hub": "C58",
+          "status": "NO_POWER",
+          "start": 134,
+          "battery_pct": 11.3,
+          "end": 187,
+          "ticks": 54
+        }
+      ],
+      "blocked_max": 54,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 44,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 143.2,
+          "y": 608.1
+        },
+        {
+          "tick": 50,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 773.2,
+          "y": 932.7
+        },
+        {
+          "tick": 55,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 182.6,
+          "y": 633.9
+        },
+        {
+          "tick": 89,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 659.9,
+          "y": 550.1
+        },
+        {
+          "tick": 104,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 636.9,
+          "y": 428.2
+        },
+        {
+          "tick": 122,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 780.3,
+          "y": 438.2
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 54,
+      "outage_max": 54,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620012,
+      "scenario": "unseen_620012_urban_night",
+      "budget": 957,
+      "score": 107.57,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 22,
+      "orders": 165,
+      "crashes": 9,
+      "nfz": 16,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.129,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D09_S",
+          "hub": "C65",
+          "status": "WAITING_PAD",
+          "start": 74,
+          "battery_pct": 32.0,
+          "end": 75,
+          "ticks": 2
+        },
+        {
+          "drone": "D02_S",
+          "hub": "C65",
+          "status": "WAITING_PAD",
+          "start": 76,
+          "battery_pct": 39.1,
+          "end": 76,
+          "ticks": 1
+        },
+        {
+          "drone": "D09_S",
+          "hub": "C65",
+          "status": "WAITING_PAD",
+          "start": 77,
+          "battery_pct": 42.6,
+          "end": 77,
+          "ticks": 1
+        },
+        {
+          "drone": "D09_S",
+          "hub": "C65",
+          "status": "NO_POWER",
+          "start": 112,
+          "battery_pct": 33.6,
+          "end": 170,
+          "ticks": 59
+        }
+      ],
+      "blocked_max": 59,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 525.0,
+          "y": 347.4
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 514.4,
+          "y": 360.6
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 525.2,
+          "y": 350.7
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 535.8,
+          "y": 340.7
+        },
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 546.0,
+          "y": 330.5
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 556.0,
+          "y": 320.1
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 565.6,
+          "y": 309.6
+        },
+        {
+          "tick": 41,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 565.6,
+          "y": 309.6
+        },
+        {
+          "tick": 53,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 226.6,
+          "y": 620.2
+        },
+        {
+          "tick": 54,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 262.4,
+          "y": 594.4
+        },
+        {
+          "tick": 54,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 379.6,
+          "y": 554.0
+        },
+        {
+          "tick": 65,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 560.8,
+          "y": 296.0
+        },
+        {
+          "tick": 65,
+          "type": "CRASH",
+          "drone_id": "D08_S",
+          "x": 361.9,
+          "y": 571.4
+        },
+        {
+          "tick": 66,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 550.1,
+          "y": 310.3
+        },
+        {
+          "tick": 67,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 539.5,
+          "y": 324.7
+        },
+        {
+          "tick": 68,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 529.1,
+          "y": 339.2
+        },
+        {
+          "tick": 69,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 518.9,
+          "y": 353.7
+        },
+        {
+          "tick": 69,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 518.9,
+          "y": 353.7
+        },
+        {
+          "tick": 81,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 165.8,
+          "y": 438.1
+        },
+        {
+          "tick": 82,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 534.5,
+          "y": 315.9
+        },
+        {
+          "tick": 83,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "x": 534.5,
+          "y": 315.9
+        },
+        {
+          "tick": 84,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 541.3,
+          "y": 297.9
+        },
+        {
+          "tick": 85,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 548.5,
+          "y": 280.1
+        },
+        {
+          "tick": 87,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 590.5,
+          "y": 212.8
+        },
+        {
+          "tick": 187,
+          "type": "CRASH",
+          "drone_id": "D09_S",
+          "x": 562.7,
+          "y": 717.0
+        }
+      ],
+      "pad_ticks": 4,
+      "pad_max": 2,
+      "outage_ticks": 59,
+      "outage_max": 59,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620013,
+      "scenario": "unseen_620013_mountain_frontier",
+      "budget": 927,
+      "score": 37.62,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 1,
+      "delivered": 6,
+      "orders": 180,
+      "crashes": 8,
+      "nfz": 9,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.111,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D01_R",
+          "hub": "J",
+          "status": "NO_POWER",
+          "start": 28,
+          "battery_pct": 2.1,
+          "end": 73,
+          "ticks": 46
+        }
+      ],
+      "blocked_max": 46,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 32,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 662.3,
+          "y": 438.0
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 354.2,
+          "y": 552.1
+        },
+        {
+          "tick": 35,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 354.2,
+          "y": 552.1
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 488.3,
+          "y": 557.6
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 478.0,
+          "y": 538.8
+        },
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 468.0,
+          "y": 520.0
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 458.3,
+          "y": 501.0
+        },
+        {
+          "tick": 40,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 458.3,
+          "y": 501.0
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 467.2,
+          "y": 545.7
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 461.8,
+          "y": 552.9
+        },
+        {
+          "tick": 42,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "x": 461.8,
+          "y": 552.9
+        },
+        {
+          "tick": 43,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 461.2,
+          "y": 549.3
+        },
+        {
+          "tick": 43,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 461.2,
+          "y": 549.3
+        },
+        {
+          "tick": 44,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 335.2,
+          "y": 552.5
+        },
+        {
+          "tick": 45,
+          "type": "CRASH",
+          "drone_id": "D08_S",
+          "x": 192.5,
+          "y": 524.2
+        },
+        {
+          "tick": 88,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 505.9,
+          "y": 468.8
+        },
+        {
+          "tick": 111,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 364.5,
+          "y": 378.4
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 46,
+      "outage_max": 46,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620014,
+      "scenario": "unseen_620014_archipelago",
+      "budget": 802,
+      "score": 122.64,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 2,
+      "delivered": 16,
+      "orders": 158,
+      "crashes": 7,
+      "nfz": 28,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.132,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D07_R",
+          "hub": "A53",
+          "status": "NO_POWER",
+          "start": 45,
+          "battery_pct": 22.3,
+          "end": 91,
+          "ticks": 47
+        }
+      ],
+      "blocked_max": 47,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 663.0,
+          "y": 376.2
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 646.8,
+          "y": 379.3
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 630.8,
+          "y": 381.5
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 614.9,
+          "y": 382.5
+        },
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 599.4,
+          "y": 382.3
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 584.3,
+          "y": 380.7
+        },
+        {
+          "tick": 40,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 584.3,
+          "y": 380.7
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 597.2,
+          "y": 336.4
+        },
+        {
+          "tick": 42,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 593.8,
+          "y": 349.1
+        },
+        {
+          "tick": 43,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 590.4,
+          "y": 361.7
+        },
+        {
+          "tick": 44,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 606.0,
+          "y": 365.8
+        },
+        {
+          "tick": 45,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 622.3,
+          "y": 359.4
+        },
+        {
+          "tick": 46,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 638.5,
+          "y": 353.3
+        },
+        {
+          "tick": 47,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 654.8,
+          "y": 347.7
+        },
+        {
+          "tick": 48,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 671.2,
+          "y": 342.6
+        },
+        {
+          "tick": 49,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 687.5,
+          "y": 338.1
+        },
+        {
+          "tick": 50,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 703.8,
+          "y": 334.5
+        },
+        {
+          "tick": 50,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 703.8,
+          "y": 334.5
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 185.2,
+          "y": 788.4
+        },
+        {
+          "tick": 54,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 705.2,
+          "y": 397.2
+        },
+        {
+          "tick": 55,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 699.6,
+          "y": 404.0
+        },
+        {
+          "tick": 56,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 694.0,
+          "y": 410.9
+        },
+        {
+          "tick": 57,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 688.4,
+          "y": 417.7
+        },
+        {
+          "tick": 58,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 682.7,
+          "y": 424.5
+        },
+        {
+          "tick": 59,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 677.1,
+          "y": 431.3
+        },
+        {
+          "tick": 59,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 677.1,
+          "y": 431.3
+        },
+        {
+          "tick": 68,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 517.6,
+          "y": 854.6
+        },
+        {
+          "tick": 92,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 697.1,
+          "y": 358.1
+        },
+        {
+          "tick": 93,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 681.9,
+          "y": 374.9
+        },
+        {
+          "tick": 94,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 666.5,
+          "y": 391.6
+        },
+        {
+          "tick": 95,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 651.1,
+          "y": 408.1
+        },
+        {
+          "tick": 96,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 635.6,
+          "y": 424.5
+        },
+        {
+          "tick": 97,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 620.0,
+          "y": 440.7
+        },
+        {
+          "tick": 98,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 586.2,
+          "y": 467.5
+        },
+        {
+          "tick": 198,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 523.8,
+          "y": 306.2
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 47,
+      "outage_max": 47,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620015,
+      "scenario": "unseen_620015_urban_night",
+      "budget": 720,
+      "score": 64.98,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 1,
+      "delivered": 11,
+      "orders": 175,
+      "crashes": 6,
+      "nfz": 4,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.79,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D05_S",
+          "hub": "A43",
+          "status": "WAITING_PAD",
+          "start": 34,
+          "battery_pct": 44.6,
+          "end": 42,
+          "ticks": 9
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A43",
+          "status": "WAITING_PAD",
+          "start": 37,
+          "battery_pct": 32.8,
+          "end": 40,
+          "ticks": 4
+        },
+        {
+          "drone": "D05_S",
+          "hub": "A43",
+          "status": "NO_POWER",
+          "start": 43,
+          "battery_pct": 44.6,
+          "end": 101,
+          "ticks": 59
+        },
+        {
+          "drone": "D04_R",
+          "hub": "A43",
+          "status": "NO_POWER",
+          "start": 50,
+          "battery_pct": 24.2,
+          "end": 101,
+          "ticks": 52
+        },
+        {
+          "drone": "D05_S",
+          "hub": "A43",
+          "status": "WAITING_PAD",
+          "start": 102,
+          "battery_pct": 44.6,
+          "end": 103,
+          "ticks": 2
+        }
+      ],
+      "blocked_max": 70,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 49,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 536.3,
+          "y": 315.2
+        },
+        {
+          "tick": 51,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 488.9,
+          "y": 287.0
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 488.9,
+          "y": 287.0
+        },
+        {
+          "tick": 51,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 380.4,
+          "y": 322.0
+        },
+        {
+          "tick": 52,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 387.7,
+          "y": 313.9
+        },
+        {
+          "tick": 53,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 373.5,
+          "y": 307.9
+        },
+        {
+          "tick": 58,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 622.7,
+          "y": 553.7
+        },
+        {
+          "tick": 100,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 383.9,
+          "y": 387.9
+        },
+        {
+          "tick": 115,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 770.6,
+          "y": 373.4
+        },
+        {
+          "tick": 160,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 856.3,
+          "y": 318.1
+        }
+      ],
+      "pad_ticks": 15,
+      "pad_max": 9,
+      "outage_ticks": 111,
+      "outage_max": 59,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620016,
+      "scenario": "unseen_620016_valley",
+      "budget": 692,
+      "score": 195.16,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 0,
+      "delivered": 30,
+      "orders": 180,
+      "crashes": 4,
+      "nfz": 2,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 1.094,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 108,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D02_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 64,
+          "battery_pct": 34.0,
+          "end": 66,
+          "ticks": 3
+        },
+        {
+          "drone": "D05_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 67,
+          "battery_pct": 41.4,
+          "end": 67,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 68,
+          "battery_pct": 44.6,
+          "end": 68,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 76,
+          "battery_pct": 42.9,
+          "end": 76,
+          "ticks": 1
+        },
+        {
+          "drone": "D05_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 90,
+          "battery_pct": 42.9,
+          "end": 91,
+          "ticks": 2
+        },
+        {
+          "drone": "D02_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 92,
+          "battery_pct": 44.0,
+          "end": 92,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 113,
+          "battery_pct": 42.5,
+          "end": 113,
+          "ticks": 1
+        },
+        {
+          "drone": "D05_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 150,
+          "battery_pct": 41.2,
+          "end": 150,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 151,
+          "battery_pct": 46.9,
+          "end": 151,
+          "ticks": 1
+        },
+        {
+          "drone": "D02_S",
+          "hub": "D29",
+          "status": "WAITING_PAD",
+          "start": 163,
+          "battery_pct": 43.2,
+          "end": 164,
+          "ticks": 2
+        }
+      ],
+      "blocked_max": 3,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 461.7,
+          "y": 608.5
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 467.2,
+          "y": 620.2
+        },
+        {
+          "tick": 41,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 622.6,
+          "y": 348.9
+        },
+        {
+          "tick": 70,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 433.7,
+          "y": 333.3
+        },
+        {
+          "tick": 110,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 354.7,
+          "y": 255.3
+        },
+        {
+          "tick": 144,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 621.4,
+          "y": 807.3
+        }
+      ],
+      "pad_ticks": 14,
+      "pad_max": 3,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620017,
+      "scenario": "unseen_620017_coastal_gale",
+      "budget": 850,
+      "score": 81.91,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 15,
+      "orders": 190,
+      "crashes": 7,
+      "nfz": 0,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.117,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 48,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D01_R",
+          "hub": "C84",
+          "status": "WAITING_PAD",
+          "start": 34,
+          "battery_pct": 22.3,
+          "end": 35,
+          "ticks": 2
+        },
+        {
+          "drone": "D07_R",
+          "hub": "C84",
+          "status": "WAITING_PAD",
+          "start": 36,
+          "battery_pct": 25.5,
+          "end": 36,
+          "ticks": 1
+        },
+        {
+          "drone": "D01_R",
+          "hub": "C84",
+          "status": "WAITING_PAD",
+          "start": 37,
+          "battery_pct": 30.2,
+          "end": 37,
+          "ticks": 1
+        },
+        {
+          "drone": "D07_R",
+          "hub": "C84",
+          "status": "WAITING_PAD",
+          "start": 38,
+          "battery_pct": 33.3,
+          "end": 38,
+          "ticks": 1
+        }
+      ],
+      "blocked_max": 2,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 40,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 156.7,
+          "y": 548.1
+        },
+        {
+          "tick": 48,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 713.7,
+          "y": 690.2
+        },
+        {
+          "tick": 56,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 279.4,
+          "y": 528.2
+        },
+        {
+          "tick": 57,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 153.9,
+          "y": 783.3
+        },
+        {
+          "tick": 59,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 521.7,
+          "y": 223.2
+        },
+        {
+          "tick": 79,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 712.8,
+          "y": 664.8
+        },
+        {
+          "tick": 127,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 240.8,
+          "y": 639.4
+        }
+      ],
+      "pad_ticks": 5,
+      "pad_max": 2,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620018,
+      "scenario": "unseen_620018_urban_night",
+      "budget": 732,
+      "score": 33.14,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 8,
+      "orders": 168,
+      "crashes": 6,
+      "nfz": 1,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.101,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [],
+      "blocked_max": 0,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 34,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 502.0,
+          "y": 687.2
+        },
+        {
+          "tick": 49,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 98.4,
+          "y": 783.1
+        },
+        {
+          "tick": 53,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 235.8,
+          "y": 553.1
+        },
+        {
+          "tick": 65,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 524.7,
+          "y": 371.4
+        },
+        {
+          "tick": 65,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 524.7,
+          "y": 371.4
+        },
+        {
+          "tick": 73,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 86.6,
+          "y": 780.6
+        },
+        {
+          "tick": 81,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 569.1,
+          "y": 542.5
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620019,
+      "scenario": "unseen_620019_mountain_frontier",
+      "budget": 878,
+      "score": 13.63,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 1,
+      "delivered": 2,
+      "orders": 168,
+      "crashes": 7,
+      "nfz": 25,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.19,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D04_R",
+          "hub": "J",
+          "status": "NO_POWER",
+          "start": 32,
+          "battery_pct": 10.8,
+          "end": 80,
+          "ticks": 49
+        },
+        {
+          "drone": "D08_S",
+          "hub": "J",
+          "status": "NO_POWER",
+          "start": 39,
+          "battery_pct": 25.2,
+          "end": 80,
+          "ticks": 42
+        },
+        {
+          "drone": "D08_S",
+          "hub": "J",
+          "status": "WAITING_PAD",
+          "start": 81,
+          "battery_pct": 25.2,
+          "end": 82,
+          "ticks": 2
+        },
+        {
+          "drone": "D04_R",
+          "hub": "J",
+          "status": "WAITING_PAD",
+          "start": 83,
+          "battery_pct": 26.4,
+          "end": 83,
+          "ticks": 1
+        },
+        {
+          "drone": "D08_S",
+          "hub": "J",
+          "status": "WAITING_PAD",
+          "start": 84,
+          "battery_pct": 35.8,
+          "end": 85,
+          "ticks": 2
+        }
+      ],
+      "blocked_max": 49,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 32,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 559.6,
+          "y": 456.9
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 584.8,
+          "y": 573.8
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 515.3,
+          "y": 508.6
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 586.1,
+          "y": 622.3
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 559.8,
+          "y": 548.3
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 592.8,
+          "y": 583.6
+        },
+        {
+          "tick": 36,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 592.8,
+          "y": 583.6
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 515.7,
+          "y": 512.7
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 584.6,
+          "y": 611.0
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 567.6,
+          "y": 551.8
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 515.9,
+          "y": 516.7
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-1",
+          "x": 583.1,
+          "y": 599.7
+        },
+        {
+          "tick": 37,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 583.1,
+          "y": 599.7
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 578.5,
+          "y": 559.1
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 515.8,
+          "y": 520.5
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 589.0,
+          "y": 566.8
+        },
+        {
+          "tick": 38,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 589.0,
+          "y": 566.8
+        },
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 515.5,
+          "y": 524.1
+        },
+        {
+          "tick": 39,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 515.5,
+          "y": 524.1
+        },
+        {
+          "tick": 51,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 496.7,
+          "y": 518.4
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 496.7,
+          "y": 518.4
+        },
+        {
+          "tick": 87,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 510.4,
+          "y": 517.6
+        },
+        {
+          "tick": 88,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 508.9,
+          "y": 530.4
+        },
+        {
+          "tick": 88,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 527.9,
+          "y": 518.4
+        },
+        {
+          "tick": 89,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 507.3,
+          "y": 543.3
+        },
+        {
+          "tick": 89,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 517.6,
+          "y": 516.1
+        },
+        {
+          "tick": 90,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 505.9,
+          "y": 556.2
+        },
+        {
+          "tick": 91,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 504.5,
+          "y": 569.0
+        },
+        {
+          "tick": 91,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 504.5,
+          "y": 569.0
+        },
+        {
+          "tick": 92,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 521.4,
+          "y": 530.9
+        },
+        {
+          "tick": 93,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 514.1,
+          "y": 525.5
+        },
+        {
+          "tick": 94,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D08_S",
+          "nfz_id": "NFZ-1",
+          "x": 507.8,
+          "y": 519.5
+        }
+      ],
+      "pad_ticks": 5,
+      "pad_max": 2,
+      "outage_ticks": 91,
+      "outage_max": 49,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620020,
+      "scenario": "unseen_620020_archipelago",
+      "budget": 733,
+      "score": 81.19,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 2,
+      "delivered": 14,
+      "orders": 192,
+      "crashes": 6,
+      "nfz": 0,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 31.25,
+      "max_wall_ms": 0.914,
+      "peak_cpu_ms": 31.25,
+      "peak_tick": 6,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D05_S",
+          "hub": "A74",
+          "status": "NO_POWER",
+          "start": 54,
+          "battery_pct": 6.8,
+          "end": 99,
+          "ticks": 46
+        },
+        {
+          "drone": "D05_S",
+          "hub": "C42",
+          "status": "NO_POWER",
+          "start": 139,
+          "battery_pct": 12.2,
+          "end": 175,
+          "ticks": 37
+        }
+      ],
+      "blocked_max": 46,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 28,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 753.2,
+          "y": 314.6
+        },
+        {
+          "tick": 60,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 756.7,
+          "y": 473.7
+        },
+        {
+          "tick": 63,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 393.7,
+          "y": 831.8
+        },
+        {
+          "tick": 81,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 659.9,
+          "y": 880.0
+        },
+        {
+          "tick": 90,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 391.8,
+          "y": 845.7
+        },
+        {
+          "tick": 206,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 425.8,
+          "y": 811.8
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 83,
+      "outage_max": 46,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620021,
+      "scenario": "unseen_620021_urban_night",
+      "budget": 688,
+      "score": 43.63,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 6,
+      "orders": 164,
+      "crashes": 6,
+      "nfz": 7,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.156,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D05_S",
+          "hub": "A79",
+          "status": "NO_POWER",
+          "start": 33,
+          "battery_pct": 16.9,
+          "end": 81,
+          "ticks": 49
+        }
+      ],
+      "blocked_max": 49,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 32,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 606.4,
+          "y": 508.3
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 679.4,
+          "y": 601.2
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 679.9,
+          "y": 594.8
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 680.4,
+          "y": 588.5
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 688.9,
+          "y": 579.7
+        },
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 697.3,
+          "y": 571.0
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 705.6,
+          "y": 562.1
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D03_H",
+          "nfz_id": "NFZ-1",
+          "x": 713.9,
+          "y": 553.3
+        },
+        {
+          "tick": 41,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 713.9,
+          "y": 553.3
+        },
+        {
+          "tick": 46,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 209.3,
+          "y": 334.7
+        },
+        {
+          "tick": 55,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 277.3,
+          "y": 269.3
+        },
+        {
+          "tick": 63,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 314.2,
+          "y": 342.2
+        },
+        {
+          "tick": 94,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 332.9,
+          "y": 538.4
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 49,
+      "outage_max": 49,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620022,
+      "scenario": "unseen_620022_valley",
+      "budget": 721,
+      "score": 87.86,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 0,
+      "delivered": 16,
+      "orders": 200,
+      "crashes": 6,
+      "nfz": 0,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.229,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [],
+      "blocked_max": 0,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 39,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 125.7,
+          "y": 277.5
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 471.5,
+          "y": 768.0
+        },
+        {
+          "tick": 54,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 874.2,
+          "y": 654.4
+        },
+        {
+          "tick": 66,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 373.4,
+          "y": 204.3
+        },
+        {
+          "tick": 100,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 368.9,
+          "y": 421.6
+        },
+        {
+          "tick": 139,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 809.9,
+          "y": 390.6
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620023,
+      "scenario": "unseen_620023_coastal_gale",
+      "budget": 707,
+      "score": 114.47,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 14,
+      "orders": 149,
+      "crashes": 6,
+      "nfz": 2,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 2.104,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D05_S",
+          "hub": "C99",
+          "status": "WAITING_PAD",
+          "start": 50,
+          "battery_pct": 38.9,
+          "end": 52,
+          "ticks": 3
+        },
+        {
+          "drone": "D03_H",
+          "hub": "B89",
+          "status": "NO_POWER",
+          "start": 65,
+          "battery_pct": 13.2,
+          "end": 114,
+          "ticks": 50
+        }
+      ],
+      "blocked_max": 50,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 43,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 444.1,
+          "y": 869.7
+        },
+        {
+          "tick": 55,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "x": 474.6,
+          "y": 339.8
+        },
+        {
+          "tick": 56,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 469.8,
+          "y": 335.8
+        },
+        {
+          "tick": 56,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 469.8,
+          "y": 335.8
+        },
+        {
+          "tick": 70,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 541.8,
+          "y": 808.3
+        },
+        {
+          "tick": 71,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 134.8,
+          "y": 213.9
+        },
+        {
+          "tick": 105,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 234.7,
+          "y": 413.9
+        },
+        {
+          "tick": 136,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 844.1,
+          "y": 878.6
+        }
+      ],
+      "pad_ticks": 3,
+      "pad_max": 3,
+      "outage_ticks": 50,
+      "outage_max": 50,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620024,
+      "scenario": "unseen_620024_urban_night",
+      "budget": 893,
+      "score": 118.02,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 23,
+      "orders": 162,
+      "crashes": 7,
+      "nfz": 2,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 0.0,
+      "max_wall_ms": 0.855,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D08_S",
+          "hub": "D59",
+          "status": "WAITING_PAD",
+          "start": 38,
+          "battery_pct": 44.1,
+          "end": 39,
+          "ticks": 2
+        },
+        {
+          "drone": "D06_H",
+          "hub": "C62",
+          "status": "WAITING_PAD",
+          "start": 58,
+          "battery_pct": 25.0,
+          "end": 60,
+          "ticks": 3
+        },
+        {
+          "drone": "D05_S",
+          "hub": "B40",
+          "status": "NO_POWER",
+          "start": 86,
+          "battery_pct": 46.6,
+          "end": 143,
+          "ticks": 58
+        },
+        {
+          "drone": "D05_S",
+          "hub": "C62",
+          "status": "NO_POWER",
+          "start": 159,
+          "battery_pct": 19.2,
+          "end": 181,
+          "ticks": 23
+        }
+      ],
+      "blocked_max": 58,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 52,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 825.3,
+          "y": 402.0
+        },
+        {
+          "tick": 55,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 404.4,
+          "y": 590.3
+        },
+        {
+          "tick": 56,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D07_R",
+          "nfz_id": "NFZ-1",
+          "x": 396.3,
+          "y": 580.2
+        },
+        {
+          "tick": 56,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 396.3,
+          "y": 580.2
+        },
+        {
+          "tick": 57,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 514.3,
+          "y": 478.0
+        },
+        {
+          "tick": 79,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 796.8,
+          "y": 313.0
+        },
+        {
+          "tick": 81,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 634.9,
+          "y": 817.4
+        },
+        {
+          "tick": 87,
+          "type": "CRASH",
+          "drone_id": "D08_S",
+          "x": 730.5,
+          "y": 235.1
+        },
+        {
+          "tick": 103,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 462.9,
+          "y": 383.5
+        }
+      ],
+      "pad_ticks": 5,
+      "pad_max": 3,
+      "outage_ticks": 81,
+      "outage_max": 58,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620025,
+      "scenario": "unseen_620025_mountain_frontier",
+      "budget": 814,
+      "score": 63.42,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 1,
+      "delivered": 13,
+      "orders": 175,
+      "crashes": 6,
+      "nfz": 12,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.134,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 117,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D04_R",
+          "hub": "J",
+          "status": "NO_POWER",
+          "start": 43,
+          "battery_pct": 32.7,
+          "end": 85,
+          "ticks": 43
+        }
+      ],
+      "blocked_max": 43,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 374.6,
+          "y": 511.2
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 365.0,
+          "y": 501.8
+        },
+        {
+          "tick": 37,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 527.3,
+          "y": 783.9
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 355.5,
+          "y": 492.2
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 346.3,
+          "y": 482.6
+        },
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 337.2,
+          "y": 472.9
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 343.2,
+          "y": 475.1
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 349.3,
+          "y": 477.3
+        },
+        {
+          "tick": 42,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 355.4,
+          "y": 479.4
+        },
+        {
+          "tick": 43,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 361.5,
+          "y": 481.4
+        },
+        {
+          "tick": 44,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D06_H",
+          "nfz_id": "NFZ-1",
+          "x": 367.6,
+          "y": 483.2
+        },
+        {
+          "tick": 44,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 367.6,
+          "y": 483.2
+        },
+        {
+          "tick": 51,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 525.7,
+          "y": 120.9
+        },
+        {
+          "tick": 59,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 391.2,
+          "y": 484.9
+        },
+        {
+          "tick": 60,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 379.3,
+          "y": 488.2
+        },
+        {
+          "tick": 60,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 379.3,
+          "y": 488.2
+        },
+        {
+          "tick": 67,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 609.7,
+          "y": 585.1
+        },
+        {
+          "tick": 68,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 722.4,
+          "y": 623.1
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 43,
+      "outage_max": 43,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620026,
+      "scenario": "unseen_620026_archipelago",
+      "budget": 930,
+      "score": 112.4,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 2,
+      "delivered": 23,
+      "orders": 189,
+      "crashes": 8,
+      "nfz": 6,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.101,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 148,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D08_S",
+          "hub": "A94",
+          "status": "NO_POWER",
+          "start": 24,
+          "battery_pct": 34.9,
+          "end": 68,
+          "ticks": 45
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A94",
+          "status": "NO_POWER",
+          "start": 28,
+          "battery_pct": 31.8,
+          "end": 68,
+          "ticks": 41
+        },
+        {
+          "drone": "D04_R",
+          "hub": "A94",
+          "status": "NO_POWER",
+          "start": 33,
+          "battery_pct": 33.1,
+          "end": 68,
+          "ticks": 36
+        },
+        {
+          "drone": "D04_R",
+          "hub": "A94",
+          "status": "WAITING_PAD",
+          "start": 69,
+          "battery_pct": 33.1,
+          "end": 69,
+          "ticks": 1
+        },
+        {
+          "drone": "D08_S",
+          "hub": "A94",
+          "status": "WAITING_PAD",
+          "start": 69,
+          "battery_pct": 34.9,
+          "end": 70,
+          "ticks": 2
+        },
+        {
+          "drone": "D02_S",
+          "hub": "A94",
+          "status": "WAITING_PAD",
+          "start": 70,
+          "battery_pct": 42.4,
+          "end": 71,
+          "ticks": 2
+        },
+        {
+          "drone": "D08_S",
+          "hub": "A94",
+          "status": "WAITING_PAD",
+          "start": 72,
+          "battery_pct": 45.5,
+          "end": 72,
+          "ticks": 1
+        },
+        {
+          "drone": "D08_S",
+          "hub": "A94",
+          "status": "WAITING_PAD",
+          "start": 89,
+          "battery_pct": 32.5,
+          "end": 92,
+          "ticks": 4
+        }
+      ],
+      "blocked_max": 47,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 26,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 411.9,
+          "y": 227.0
+        },
+        {
+          "tick": 36,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 666.2,
+          "y": 557.1
+        },
+        {
+          "tick": 38,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 285.9,
+          "y": 521.2
+        },
+        {
+          "tick": 39,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 288.9,
+          "y": 543.6
+        },
+        {
+          "tick": 40,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 291.9,
+          "y": 566.0
+        },
+        {
+          "tick": 41,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 295.0,
+          "y": 588.5
+        },
+        {
+          "tick": 42,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D01_R",
+          "nfz_id": "NFZ-1",
+          "x": 298.2,
+          "y": 610.9
+        },
+        {
+          "tick": 42,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 298.2,
+          "y": 610.9
+        },
+        {
+          "tick": 58,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 267.3,
+          "y": 298.3
+        },
+        {
+          "tick": 61,
+          "type": "CRASH",
+          "drone_id": "D07_R",
+          "x": 797.2,
+          "y": 675.1
+        },
+        {
+          "tick": 97,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 406.9,
+          "y": 612.8
+        },
+        {
+          "tick": 101,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 463.2,
+          "y": 537.9
+        },
+        {
+          "tick": 153,
+          "type": "CRASH",
+          "drone_id": "D08_S",
+          "x": 533.5,
+          "y": 512.0
+        },
+        {
+          "tick": 236,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 886.8,
+          "y": 265.9
+        }
+      ],
+      "pad_ticks": 10,
+      "pad_max": 4,
+      "outage_ticks": 122,
+      "outage_max": 45,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620027,
+      "scenario": "unseen_620027_urban_night",
+      "budget": 702,
+      "score": 90.98,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 17,
+      "orders": 173,
+      "crashes": 6,
+      "nfz": 2,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 31.25,
+      "max_wall_ms": 0.174,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [
+        {
+          "drone": "D05_S",
+          "hub": "C83",
+          "status": "WAITING_PAD",
+          "start": 82,
+          "battery_pct": 43.2,
+          "end": 84,
+          "ticks": 3
+        }
+      ],
+      "blocked_max": 3,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 23,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 798.7,
+          "y": 235.2
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 484.8,
+          "y": 644.2
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 478.0,
+          "y": 651.6
+        },
+        {
+          "tick": 36,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 478.0,
+          "y": 651.6
+        },
+        {
+          "tick": 57,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 620.1,
+          "y": 712.8
+        },
+        {
+          "tick": 101,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 778.0,
+          "y": 330.2
+        },
+        {
+          "tick": 126,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 717.9,
+          "y": 594.7
+        },
+        {
+          "tick": 146,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 912.0,
+          "y": 653.7
+        }
+      ],
+      "pad_ticks": 3,
+      "pad_max": 3,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620028,
+      "scenario": "unseen_620028_valley",
+      "budget": 685,
+      "score": 49.7,
+      "error": "",
+      "handoffs": [],
+      "recon": 0,
+      "zones": 0,
+      "delivered": 7,
+      "orders": 170,
+      "crashes": 6,
+      "nfz": 6,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.219,
+      "peak_cpu_ms": 15.625,
+      "peak_tick": 124,
+      "spikes": [],
+      "waits": [],
+      "blocked_max": 0,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 301.9,
+          "y": 633.1
+        },
+        {
+          "tick": 35,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 365.4,
+          "y": 642.2
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 293.0,
+          "y": 622.5
+        },
+        {
+          "tick": 36,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 364.2,
+          "y": 650.3
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-1",
+          "x": 284.1,
+          "y": 611.8
+        },
+        {
+          "tick": 37,
+          "type": "CRASH",
+          "drone_id": "D02_S",
+          "x": 284.1,
+          "y": 611.8
+        },
+        {
+          "tick": 37,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D04_R",
+          "nfz_id": "NFZ-1",
+          "x": 363.2,
+          "y": 658.4
+        },
+        {
+          "tick": 37,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 363.2,
+          "y": 658.4
+        },
+        {
+          "tick": 39,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 748.0,
+          "y": 472.3
+        },
+        {
+          "tick": 63,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 572.0,
+          "y": 374.6
+        },
+        {
+          "tick": 67,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 220.4,
+          "y": 331.7
+        },
+        {
+          "tick": 73,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 873.6,
+          "y": 421.0
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    },
+    {
+      "seed": 620029,
+      "scenario": "unseen_620029_coastal_gale",
+      "budget": 682,
+      "score": 96.78,
+      "error": "",
+      "handoffs": [],
+      "recon": 1,
+      "zones": 1,
+      "delivered": 17,
+      "orders": 162,
+      "crashes": 5,
+      "nfz": 5,
+      "invalid": 0,
+      "init_cpu_ms": 0.0,
+      "cpu_ms": 15.62,
+      "max_wall_ms": 0.17,
+      "peak_cpu_ms": 0.0,
+      "peak_tick": 0,
+      "spikes": [],
+      "waits": [],
+      "blocked_max": 0,
+      "blocked_at_end": 0,
+      "invalid_samples": [],
+      "incidents": [
+        {
+          "tick": 59,
+          "type": "CRASH",
+          "drone_id": "D03_H",
+          "x": 405.0,
+          "y": 572.5
+        },
+        {
+          "tick": 62,
+          "type": "CRASH",
+          "drone_id": "D01_R",
+          "x": 762.9,
+          "y": 307.9
+        },
+        {
+          "tick": 62,
+          "type": "CRASH",
+          "drone_id": "D04_R",
+          "x": 565.0,
+          "y": 192.1
+        },
+        {
+          "tick": 64,
+          "type": "CRASH",
+          "drone_id": "D06_H",
+          "x": 396.6,
+          "y": 497.8
+        },
+        {
+          "tick": 73,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-2",
+          "x": 495.0,
+          "y": 547.2
+        },
+        {
+          "tick": 74,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-2",
+          "x": 469.8,
+          "y": 556.0
+        },
+        {
+          "tick": 75,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D05_S",
+          "nfz_id": "NFZ-2",
+          "x": 444.6,
+          "y": 564.5
+        },
+        {
+          "tick": 77,
+          "type": "CRASH",
+          "drone_id": "D05_S",
+          "x": 352.6,
+          "y": 588.1
+        },
+        {
+          "tick": 134,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-3",
+          "x": 522.4,
+          "y": 671.8
+        },
+        {
+          "tick": 135,
+          "type": "NFZ_VIOLATION",
+          "drone_id": "D02_S",
+          "nfz_id": "NFZ-3",
+          "x": 521.3,
+          "y": 700.0
+        }
+      ],
+      "pad_ticks": 0,
+      "pad_max": 0,
+      "outage_ticks": 0,
+      "outage_max": 0,
+      "standby_ticks": 0,
+      "standby_max": 0
+    }
+  ]
+}

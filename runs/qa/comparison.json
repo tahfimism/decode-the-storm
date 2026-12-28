@@ -1,0 +1,77 @@
+{
+  "Baseline": {
+    "public": {
+      "pub_01_valley_ops": 200.95,
+      "pub_02_gale_corridor": 176.9,
+      "pub_03_cold_chain_surge": 215.88,
+      "pub_04_frontier_relay": 100.22
+    },
+    "synthetic": {
+      "syn_01_tight_budget": 98.29,
+      "syn_02_heavy_cargo": 123.35,
+      "syn_03_pad_famine": 158.03,
+      "syn_04_rotating_blackouts": 107.52,
+      "syn_05_super_gale": 169.84,
+      "syn_06_hub_spoke_relay": 70.65,
+      "syn_07_cold_chain_blitz": 54.0,
+      "syn_08_hidden_recon_surge": 159.41,
+      "syn_09_isolated_depots": 90.51,
+      "syn_10_relay_outages": 60.37
+    },
+    "adversarial": {
+      "adv_01_min_budget_one_pad": 87.39,
+      "adv_02_nfz_corridor_wall": 36.34,
+      "adv_03_all_hubs_blackout_wave": 72.77
+    }
+  },
+  "V1 early": {
+    "public": {
+      "pub_01_valley_ops": 666.75,
+      "pub_02_gale_corridor": 620.58,
+      "pub_03_cold_chain_surge": 639.83,
+      "pub_04_frontier_relay": 498.83
+    },
+    "synthetic": {
+      "syn_01_tight_budget": 561.29,
+      "syn_02_heavy_cargo": 573.0,
+      "syn_03_pad_famine": 610.72,
+      "syn_04_rotating_blackouts": 573.3,
+      "syn_05_super_gale": 642.35,
+      "syn_06_hub_spoke_relay": 571.36,
+      "syn_07_cold_chain_blitz": 581.19,
+      "syn_08_hidden_recon_surge": 593.32,
+      "syn_09_isolated_depots": 471.25,
+      "syn_10_relay_outages": 410.79
+    },
+    "adversarial": {
+      "adv_01_min_budget_one_pad": 524.35,
+      "adv_02_nfz_corridor_wall": 478.5,
+      "adv_03_all_hubs_blackout_wave": 461.9
+    }
+  },
+  "Current": {
+    "public": {
+      "pub_01_valley_ops": 672.87,
+      "pub_02_gale_corridor": 654.79,
+      "pub_03_cold_chain_surge": 679.15,
+      "pub_04_frontier_relay": 590.62
+    },
+    "synthetic": {
+      "syn_01_tight_budget": 583.24,
+      "syn_02_heavy_cargo": 585.32,
+      "syn_03_pad_famine": 680.29,
+      "syn_04_rotating_blackouts": 624.23,
+      "syn_05_super_gale": 624.01,
+      "syn_06_hub_spoke_relay": 656.13,
+      "syn_07_cold_chain_blitz": 566.92,
+      "syn_08_hidden_recon_surge": 629.76,
+      "syn_09_isolated_depots": 530.63,
+      "syn_10_relay_outages": 484.09
+    },
+    "adversarial": {
+      "adv_01_min_budget_one_pad": 571.54,
+      "adv_02_nfz_corridor_wall": 532.98,
+      "adv_03_all_hubs_blackout_wave": 507.68
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Read and follow `AGENTS.md` at the repository root as the single source of truth for architecture, 60/30/10 scoring priorities, anti-overfitting rules, file ownership (`M1`–`M4`), Python/C++ policy, commit prefixes (`[Codex]` / `[ChatGPT]` / `[Claude]` / `[Gemini]`), and verification. When a task references a skill, read `.agents/skills/<skill>/SKILL.md` directly.
